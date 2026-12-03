@@ -64,7 +64,7 @@ CANDLES = 500                         # candles downloaded per timeframe (warm-u
 # ==========================================================================
 
 # timeframe -> (seconds, MEXC interval name, Kraken interval in minutes)
-TF = {"15m": (900, "Min15", 15), "1h": (3600, "Min60", 60), "4h": (14400, "Hour4", 240)}
+TF = {"15m": (900, "Min15", 15), "30m": (1800, "Min30", 30), "1h": (3600, "Hour1", 60)}
 NAMES = list(LEVELS.keys())
 STATE_FILE = Path(__file__).with_name("state.json")
 SOURCE_LABEL = {"mexc": "MEXC", "kraken": "Kraken spot BTC/USDT (MEXC unreachable)"}
