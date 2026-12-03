@@ -32,7 +32,7 @@ from datetime import date, datetime, timezone
 from pathlib import Path
 
 # ================================ SETTINGS ================================
-TIMEFRAMES = ["15m", "1h", "4h"]      # any of: 15m, 1h, 4h
+TIMEFRAMES = ["15m", "30m", "1h"]      # any of: 15m, 1h, 4h
 
 BB_LEN = 20                           # Bollinger length
 BB_MULT = 2.0                         # Bollinger multiplier (stdev)
